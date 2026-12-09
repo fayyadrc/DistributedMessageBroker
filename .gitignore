@@ -1,0 +1,5 @@
+.DS_Store
+bin/
+data/
+*.db
+dashboard/web/node_modules/
